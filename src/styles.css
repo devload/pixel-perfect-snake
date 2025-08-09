@@ -1,0 +1,85 @@
+/* 전역 스타일 */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: monospace;
+  background: #000;
+  color: #fff;
+  overflow: hidden;
+}
+
+/* 게임 컨테이너 */
+.game-container {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+}
+
+/* 캔버스 컨테이너 */
+.canvas-container {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  background: #000;
+}
+
+/* HUD 오버레이 */
+.hud {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* HUD 좌상단 */
+.hud-top-left {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  font-size: 16px;
+  line-height: 1.5;
+  text-shadow: 2px 2px 0 #000;
+}
+
+.paused {
+  color: #ffff00;
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+.game-over {
+  color: #ff0000;
+  font-weight: bold;
+  margin-top: 8px;
+  font-size: 20px;
+}
+
+/* HUD 우하단 */
+.hud-bottom-right {
+  position: absolute;
+  bottom: 16px;
+  right: 16px;
+  text-align: right;
+}
+
+.controls {
+  font-size: 14px;
+  line-height: 1.5;
+  opacity: 0.8;
+  text-shadow: 2px 2px 0 #000;
+}
+
+/* 픽셀 퍼펙트 렌더링 */
+canvas {
+  image-rendering: -moz-crisp-edges;
+  image-rendering: -webkit-crisp-edges;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
